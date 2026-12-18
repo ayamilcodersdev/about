@@ -2,11 +2,11 @@
 
 
 
-[![Stars](https://img.shields.io/github/stars/516hackers/about?style=flat-square)](https://github.com/516hackers/about/stargazers)
-[![License](https://img.shields.io/github/license/516hackers/about?style=flat-square)](LICENSE)
-[![Issues](https://img.shields.io/github/issues/516hackers/about?style=flat-square)](https://github.com/516hackers/about/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/516hackers/about?style=flat-square)](https://github.com/516hackers/about/commits/main)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2F516hackers.github.io%2Fabout%2F)](https://516hackers.github.io/about/)
+[![Stars](https://img.shields.io/github/stars/ayamilcodersdev/about?style=flat-square)](https://github.com/ayamilcodersdev/about/stargazers)
+[![License](https://img.shields.io/github/license/ayamilcodersdev/about?style=flat-square)](LICENSE)
+[![Issues](https://img.shields.io/github/issues/ayamilcodersdev/about?style=flat-square)](https://github.com/ayamilcodersdev/about/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/ayamilcodersdev/about?style=flat-square)](https://github.com/ayamilcodersdev/about/commits/main)
+**Live preview:** Currently unavailable.
 
 
 > Cybersecurity Collective | Ethical Hacking | Scam Busters
@@ -49,7 +49,7 @@ Examples include:
 
 ## 🌍 Public Presence
 - **Instagram:** [@516_hackers](https://www.instagram.com/516_hackers/)  
-- **GitHub:** [@516hackers](https://github.com/516hackers)  
+- **GitHub:** [@ayamilcodersdev](https://github.com/ayamilcodersdev)  
 
 We share updates, awareness posts, and outreach campaigns to engage the community.
 
@@ -85,7 +85,7 @@ Check our [CONTRIBUTING.md](CONTRIBUTING.md) (coming soon) for details.
 ## 📬 Contact
 - Email: [support@ayamilcoders.com](mailto:support@ayamilcoders.com)  
 - Instagram: [@516_hackers](https://www.instagram.com/516_hackers/)  
-- GitHub: [@516hackers](https://github.com/516hackers)  
+- GitHub: [@ayamilcodersdev](https://github.com/ayamilcodersdev)  
 
 ---
 
